@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshay Kumar Srivastav — Android App Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">AK<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="grid-overlay"></div>
+    <div class="fab fab-1" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/></svg>
+    </div>
+    <div class="fab fab-2" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/></svg>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow">// package com.akshay.portfolio</p>
+    <h1 class="hero-title">
+      Akshay Kumar<br><span class="accent">Srivastav</span>
+    </h1>
+    <p class="hero-subtitle">Android App Developer — Kotlin &amp; Java</p>
+    <p class="hero-desc">Building safety-focused, service-driven Android apps with clean architecture, Firebase backends, and interfaces people can actually use under pressure.</p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">
+        <span class="btn-icon">▶</span> View Projects
+      </a>
+      <a href="mailto:srivastavakshay459@gmail.com" class="btn btn-outline">Get in Touch</a>
+    </div>
+
+    <div class="hero-status">
+      <span class="status-dot"></span>
+      <span class="status-text">build.gradle synced — ready to ship</span>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <p class="section-tag">01 · Manifest</p>
+    <h2 class="section-title">About</h2>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a Computer Science undergraduate at Dewan VS Group of Institution and Engineering, Meerut, focused entirely on native Android development — Kotlin and Java on the front end, Firebase and REST APIs underneath.</p>
+        <p>My work leans toward apps that solve a real, specific problem: emergency response, public safety, local services. I care about the boring-but-critical stuff — auth flows that don't break, dashboards that load fast, UI that doesn't confuse someone in a hurry.</p>
+        <p>Alongside app development, I've trained in cyber security and ethical hacking, which shapes how I think about authentication and data handling from day one — not bolted on at the end.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="card-row"><span class="card-label">Education</span><span class="card-value">B.Tech CSE, AKTU (2023–2027)</span></div>
+        <div class="card-row"><span class="card-label">Focus</span><span class="card-value">Native Android · Kotlin/Java</span></div>
+        <div class="card-row"><span class="card-label">Backend</span><span class="card-value">Firebase · REST APIs</span></div>
+        <div class="card-row"><span class="card-label">Based in</span><span class="card-value">Uttar Pradesh, India</span></div>
+        <div class="card-row"><span class="card-label">Languages</span><span class="card-value">Hindi · English</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section skills" id="skills">
+  <div class="section-inner">
+    <p class="section-tag">02 · Dependencies</p>
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">{ }</div>
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="chip">Kotlin</span><span class="chip">Java</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">▦</div>
+        <h3>UI / Frontend</h3>
+        <div class="chip-row">
+          <span class="chip">XML</span><span class="chip">Material Design</span><span class="chip">ConstraintLayout</span><span class="chip">LinearLayout</span><span class="chip">RelativeLayout</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">☁</div>
+        <h3>Backend</h3>
+        <div class="chip-row">
+          <span class="chip">Firebase</span><span class="chip">REST APIs</span><span class="chip">Authentication</span><span class="chip">CRUD Ops</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">▤</div>
+        <h3>Database</h3>
+        <div class="chip-row">
+          <span class="chip">Firestore</span><span class="chip">Realtime DB</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">✦</div>
+        <h3>Tools</h3>
+        <div class="chip-row">
+          <span class="chip">Android Studio</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">VS Code</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">◈</div>
+        <h3>Core Concepts</h3>
+        <div class="chip-row">
+          <span class="chip">OOP</span><span class="chip">JSON</span><span class="chip">API Integration</span><span class="chip">MVC/MVVM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section projects" id="projects">
+  <div class="section-inner">
+    <p class="section-tag">03 · Activities</p>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-list">
+
+      <article class="project-card">
+        <div class="project-visual" data-app="police">
+          <div class="phone-mock">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-topbar">🚨 SafeConnect</div>
+              <div class="app-row alert">Emergency Alert</div>
+              <div class="app-row">File FIR</div>
+              <div class="app-row">Women Safety</div>
+              <div class="app-row">Track Complaint</div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="project-index">01</span>
+          <h3>Online Police &amp; FIR Assistance App</h3>
+          <p class="project-stack">Kotlin · Java · XML · Android Studio · Firebase · REST API</p>
+          <p class="project-desc">A safety-focused Android app giving people quick access to police services, emergency assistance, and digital complaint management — built for moments when speed and clarity matter most.</p>
+          <ul class="project-features">
+            <li>Secure login/authentication with personalized dashboard</li>
+            <li>Dedicated safety sections for Women, Children &amp; Senior Citizens</li>
+            <li>Emergency Alert/Alarm with real-time location tracking</li>
+            <li>Digital FIR filing with live status tracking</li>
+            <li>Category-wise emergency contact directory</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card reverse">
+        <div class="project-visual" data-app="salon">
+          <div class="phone-mock">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-topbar salon">💇 GlowBook</div>
+              <div class="app-row">Book Salon Slot</div>
+              <div class="app-row">Home Service</div>
+              <div class="app-row cart">Cart · 3 items</div>
+              <div class="app-row">Beauty Courses</div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="project-index">02</span>
+          <h3>Smart Salon &amp; Beauty Services App</h3>
+          <p class="project-stack">Kotlin · Java · XML · Android Studio · Firebase · REST API</p>
+          <p class="project-desc">A full-service Android platform for booking beauty services, ordering products, and learning — combining e-commerce, scheduling, and education in one app.</p>
+          <ul class="project-features">
+            <li>Secure login and profile management via Firebase Auth</li>
+            <li>Date/time-slot booking for salon &amp; home services</li>
+            <li>Product shopping with cart, offers &amp; promo deals</li>
+            <li>Certified Beauty &amp; Makeup courses</li>
+            <li>Direct salon contact/call integration</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRAINING ================= -->
+<section class="section training" id="training">
+  <div class="section-inner">
+    <p class="section-tag">04 · Build History</p>
+    <h2 class="section-title">Training &amp; Certifications</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Certified</span>
+          <h3>App Development</h3>
+          <p class="timeline-meta">6 Weeks · Digicoders, Lucknow</p>
+          <p>Full-Stack App Development covering XML, Kotlin, Java, Android Studio, Firebase, and REST API.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Certified</span>
+          <h3>Cyber Security</h3>
+          <p class="timeline-meta">6 Weeks · Yhills, Noida</p>
+          <p>Kali Linux, Nmap, TCP/IP, Vulnerability Scanning, and Exploitation.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Certified</span>
+          <h3>Ethical Hacking</h3>
+          <p class="timeline-meta">6 Weeks · Remarkskills Education, Noida</p>
+          <p>Kali Linux, Nmap, TCP/IP, Vulnerability Scanning, Exploitation, MobSF, Android Emulator, Android SDK.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Certified</span>
+          <h3>Web Development</h3>
+          <p class="timeline-meta">6 Weeks · Naviotech, Indore</p>
+          <p>Full-Stack Web Development covering MongoDB, Express.js, React.js, and Node.js.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+  <div class="section-inner contact-inner">
+    <p class="section-tag">05 · Runtime</p>
+    <h2 class="section-title">Let's build something</h2>
+    <p class="contact-desc">Open to Android developer roles, internships, and freelance app builds.</p>
+
+    <div class="contact-grid">
+      <a href="mailto:srivastavakshay459@gmail.com" class="contact-item">
+        <span class="contact-icon">✉</span>
+        <span>srivastavakshay459@gmail.com</span>
+      </a>
+      <a href="tel:9519246869" class="contact-item">
+        <span class="contact-icon">☎</span>
+        <span>9519246869</span>
+      </a>
+      <a href="https://linkedin.com/in/akshay-kumar-srivastav-4b9b42283" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-icon">in</span>
+        <span>linkedin.com/in/akshay-kumar-srivastav</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>// Compiled with care — Akshay Kumar Srivastav © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
